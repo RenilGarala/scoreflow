@@ -1,0 +1,9 @@
+conditional - logic
+loops - menu system
+dictornary - store data
+
+Teacher:
+1- add student
+2- view all student
+3- check student result
+4- exit
